@@ -1,0 +1,11 @@
+{
+  "name": "renovate-module-federation-repro",
+  "private": true,
+  "dependencies": {
+    "@module-federation/runtime-core": "2.9.6",
+    "@module-federation/sdk": "2.9.6"
+  },
+  "devDependencies": {
+    "@module-federation/cli": "2.9.6"
+  }
+}
